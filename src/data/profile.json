@@ -33,13 +33,21 @@
         "screenReaderLabel": "GitHub Profile",
         "icon": "ri:github-fill",
         "url": "https://github.com/Aval-Web07"
+      },
+      {
+        "ariaLabel": "linkedin profile",
+        "screenReaderLabel": "LinkedIn Profile",
+        "icon": "ri:linkedin-box-fill",
+        "url": "YOUR_LINKEDIN_URL"
+      },
+      {
+        "ariaLabel": "portfolio website",
+        "screenReaderLabel": "Portfolio Website",
+        "icon": "ri:arrow-right-up-line",
+        "url": "https://avalnoor.com/"
       }
     ],
-    "supportLink": {
-      "url": "https://avalnoor.com/",
-      "imageSrc": "https://storage.ko-fi.com/cdn/kofi6.png?v=6",
-      "imageAlt": "Visit my portfolio"
-    },
+  
     "image": {
       "src": "/me.webp",
       "alt": "Profile illustration"
