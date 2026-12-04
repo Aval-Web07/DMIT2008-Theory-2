@@ -1,6 +1,10 @@
-# Theory 2
+# DMIT-2008 Theory 2
 
-> Student Name: **AVAL NOOR**
+**Name:** Aval Noor
+
+**GitHub Username:** Aval-Web07
+
+**Live Website:** https://aval-web07.netlify.app/
 
 ![Website Screenshot](./docs/images/screenshot.png)
 
